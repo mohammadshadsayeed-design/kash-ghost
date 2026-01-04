@@ -18,7 +18,7 @@
 ### 🛠️ Installation
 ```bash
 # Clone the repository
-git clone https://github.com/mohammadshadsayeed-design/kash-ghost.git
+git clone https://github.com/kashisdeveloping/kash-ghost.git
 cd kash-ghost
 
 # Run the installer
