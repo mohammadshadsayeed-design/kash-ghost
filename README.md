@@ -15,9 +15,16 @@
 
 ### 🛠️ Installation
 ```bash
+### 🛠️ Installation
+```bash
 # Clone the repository
-git clone github.com/KashGhost.git
-cd KashGhost
+git clone https://github.com/mohammadshadsayeed-design/kash-ghost.git
+cd kash-ghost
+
+# Run the installer
+chmod +x install.sh
+./install.sh
+
 
 # Setup Virtual Environment
 python3 -m venv venv
