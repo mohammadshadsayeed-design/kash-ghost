@@ -3,7 +3,7 @@
 [![Python](img.shields.io)](www.python.org)
 [![License](img.shields.io)](opensource.org)
 
-**KashGhost** is a high-performance network anonymization suite built for Kali Linux. It automates complex system-level tasks to mask hardware identity and rotate network exit points in real-time.
+KashGhost us a high-performance network anonymization suite built for Kali Linux. It automates complex system-level tasks to mask hardware identity and rotate network exit points in real-time.
 
 ---
 
